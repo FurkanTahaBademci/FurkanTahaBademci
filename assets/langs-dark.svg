@@ -10,34 +10,40 @@
   <rect x="0.5" y="0.5" rx="10" width="494" height="177" fill="#0d1117" stroke="#30363d"/>
   <text x="25" y="35" class="title">Languages I Build With</text>
   <rect x="25" y="55" rx="5" width="445" height="10" fill="#21262d"/>
-  <rect x="25.0" y="55" width="291.0" height="10" fill="#3572A5" rx="5"/>
-  <rect x="316.0" y="55" width="102.7" height="10" fill="#00B4AB"/>
-  <rect x="418.7" y="55" width="17.1" height="10" fill="#e34c26"/>
-  <rect x="435.8" y="55" width="17.1" height="10" fill="#DA5B0B"/>
-  <rect x="452.9" y="55" width="17.1" height="10" fill="#882B0F"/>
+  <rect x="25.0" y="55" width="280.2" height="10" fill="#3572A5" rx="5"/>
+  <rect x="305.2" y="55" width="98.9" height="10" fill="#00B4AB"/>
+  <rect x="404.1" y="55" width="16.5" height="10" fill="#3178c6"/>
+  <rect x="420.6" y="55" width="16.5" height="10" fill="#e34c26"/>
+  <rect x="437.0" y="55" width="16.5" height="10" fill="#DA5B0B"/>
+  <rect x="453.5" y="55" width="16.5" height="10" fill="#882B0F"/>
   <g class="row" style="animation-delay:0.20s">
     <circle cx="30" cy="91" r="5" fill="#3572A5"/>
     <text x="43" y="95" class="label">Python</text>
-    <text x="230" y="95" class="value" text-anchor="end">17 repo · 65%</text>
+    <text x="230" y="95" class="value" text-anchor="end">17 repo · 63%</text>
   </g>
   <g class="row" style="animation-delay:0.28s">
     <circle cx="265" cy="91" r="5" fill="#00B4AB"/>
     <text x="278" y="95" class="label">Dart</text>
-    <text x="465" y="95" class="value" text-anchor="end">6 repo · 23%</text>
+    <text x="465" y="95" class="value" text-anchor="end">6 repo · 22%</text>
   </g>
   <g class="row" style="animation-delay:0.36s">
-    <circle cx="30" cy="117" r="5" fill="#e34c26"/>
-    <text x="43" y="121" class="label">HTML</text>
+    <circle cx="30" cy="117" r="5" fill="#3178c6"/>
+    <text x="43" y="121" class="label">TypeScript</text>
     <text x="230" y="121" class="value" text-anchor="end">1 repo · 4%</text>
   </g>
   <g class="row" style="animation-delay:0.44s">
-    <circle cx="265" cy="117" r="5" fill="#DA5B0B"/>
-    <text x="278" y="121" class="label">Jupyter Notebook</text>
+    <circle cx="265" cy="117" r="5" fill="#e34c26"/>
+    <text x="278" y="121" class="label">HTML</text>
     <text x="465" y="121" class="value" text-anchor="end">1 repo · 4%</text>
   </g>
   <g class="row" style="animation-delay:0.52s">
-    <circle cx="30" cy="143" r="5" fill="#882B0F"/>
-    <text x="43" y="147" class="label">ActionScript</text>
+    <circle cx="30" cy="143" r="5" fill="#DA5B0B"/>
+    <text x="43" y="147" class="label">Jupyter Notebook</text>
     <text x="230" y="147" class="value" text-anchor="end">1 repo · 4%</text>
+  </g>
+  <g class="row" style="animation-delay:0.60s">
+    <circle cx="265" cy="143" r="5" fill="#882B0F"/>
+    <text x="278" y="147" class="label">ActionScript</text>
+    <text x="465" y="147" class="value" text-anchor="end">1 repo · 4%</text>
   </g>
 </svg>

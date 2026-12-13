@@ -30,7 +30,8 @@
   <text x="505.9" y="230.0" class="muted" text-anchor="middle">2025</text>
   <rect x="620.3" y="175.0" width="46" height="35.0" fill="#00B4AB"><title>2026 · Dart: 2</title></rect>
   <rect x="620.3" y="140.0" width="46" height="35.0" fill="#3572A5"><title>2026 · Python: 2</title></rect>
-  <text x="643.3" y="132.0" class="value" text-anchor="middle">4</text>
+  <rect x="620.3" y="122.5" width="46" height="17.5" fill="#3178c6"><title>2026 · TypeScript: 1</title></rect>
+  <text x="643.3" y="114.5" class="value" text-anchor="middle">5</text>
   <text x="643.3" y="230.0" class="muted" text-anchor="middle">2026</text>
   <g class="row" style="animation-delay:0.20s">
     <rect x="25" y="255" width="10" height="10" rx="2" fill="#3572A5"/>
@@ -45,11 +46,15 @@
     <text x="169" y="265" class="label">ActionScript</text>
   </g>
   <g class="row" style="animation-delay:0.44s">
-    <rect x="273" y="255" width="10" height="10" rx="2" fill="#DA5B0B"/>
-    <text x="289" y="265" class="label">Jupyter Notebook</text>
+    <rect x="273" y="255" width="10" height="10" rx="2" fill="#3178c6"/>
+    <text x="289" y="265" class="label">TypeScript</text>
   </g>
   <g class="row" style="animation-delay:0.52s">
-    <rect x="425" y="255" width="10" height="10" rx="2" fill="#e34c26"/>
-    <text x="441" y="265" class="label">HTML</text>
+    <rect x="377" y="255" width="10" height="10" rx="2" fill="#DA5B0B"/>
+    <text x="393" y="265" class="label">Jupyter Notebook</text>
+  </g>
+  <g class="row" style="animation-delay:0.60s">
+    <rect x="529" y="255" width="10" height="10" rx="2" fill="#e34c26"/>
+    <text x="545" y="265" class="label">HTML</text>
   </g>
 </svg>
