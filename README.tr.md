@@ -72,7 +72,6 @@
 - 🌱 Yeni dal açtı: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-12</sub>
 - ⭐ Yıldızladı: [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>2026-11-28</sub>
 - ⭐ Yıldızladı: [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) <sub>2026-11-27</sub>
-- 🚀 Sürüm yayınladı: [BtKontrolRobomer](https://github.com/FurkanTahaBademci/BtKontrolRobomer) <sub>2026-11-14</sub>
 <!-- ACTIVITY:END -->
 
 ---
