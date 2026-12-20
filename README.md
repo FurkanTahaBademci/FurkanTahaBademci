@@ -28,7 +28,7 @@
 - 📫 Reach me at **tahafurkanbademci@gmail.com**
 
 <!-- NOW:START -->
-🔨 Currently working on **[mindcore](https://github.com/FurkanTahaBademci/mindcore)** <sub>(last push 2026-12-12)</sub>
+🔨 Currently working on **[mindcore](https://github.com/FurkanTahaBademci/mindcore)** <sub>(last push 2026-12-19)</sub>
 <!-- NOW:END -->
 
 ## 🌐 Socials
@@ -56,7 +56,7 @@
 <!-- LATEST-REPOS:START -->
 | Repository | Description | Language | ⭐ | Last push |
 | --- | --- | --- | --- | --- |
-| [mindcore](https://github.com/FurkanTahaBademci/mindcore) | — | TypeScript | 0 | 2026-12-12 |
+| [mindcore](https://github.com/FurkanTahaBademci/mindcore) | — | TypeScript | 0 | 2026-12-19 |
 | [MucitAkademi](https://github.com/FurkanTahaBademci/MucitAkademi) | — | Python | 0 | 2026-11-21 |
 | [BtKontrolRobomer](https://github.com/FurkanTahaBademci/BtKontrolRobomer) | — | Dart | 0 | 2026-11-14 |
 | [trade-ai](https://github.com/FurkanTahaBademci/trade-ai) | — | Python | 1 | 2026-10-29 |
@@ -68,6 +68,7 @@
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- ⬆️ Pushed 1 commit to [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-19</sub>
 - ⬆️ Pushed 4 commits to [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-12</sub>
 - 🌱 Opened a new branch in [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-12</sub>
 - ⭐ Starred [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>2026-11-28</sub>
