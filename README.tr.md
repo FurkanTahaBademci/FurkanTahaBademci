@@ -28,7 +28,7 @@
 - 📫 İletişim: **tahafurkanbademci@gmail.com**
 
 <!-- NOW:START -->
-🔨 Şu an üzerinde çalıştığım proje: **[mindcore](https://github.com/FurkanTahaBademci/mindcore)** <sub>(last push 2026-12-19)</sub>
+🔨 Şu an üzerinde çalıştığım proje: **[mindcore](https://github.com/FurkanTahaBademci/mindcore)** <sub>(last push 2026-12-20)</sub>
 <!-- NOW:END -->
 
 ## 🌐 Sosyal Medya
@@ -56,7 +56,7 @@
 <!-- LATEST-REPOS:START -->
 | Depo | Açıklama | Dil | ⭐ | Son push |
 | --- | --- | --- | --- | --- |
-| [mindcore](https://github.com/FurkanTahaBademci/mindcore) | — | TypeScript | 0 | 2026-12-19 |
+| [mindcore](https://github.com/FurkanTahaBademci/mindcore) | — | TypeScript | 0 | 2026-12-20 |
 | [MucitAkademi](https://github.com/FurkanTahaBademci/MucitAkademi) | — | Python | 0 | 2026-11-21 |
 | [BtKontrolRobomer](https://github.com/FurkanTahaBademci/BtKontrolRobomer) | — | Dart | 0 | 2026-11-14 |
 | [trade-ai](https://github.com/FurkanTahaBademci/trade-ai) | — | Python | 1 | 2026-10-29 |
@@ -68,7 +68,7 @@
 ## ⚡ Son Etkinlikler
 
 <!-- ACTIVITY:START -->
-- ⬆️ 1 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-19</sub>
+- ⬆️ 9 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-19</sub>
 - ⬆️ 4 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-12</sub>
 - 🌱 Yeni dal açtı: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-12</sub>
 - ⭐ Yıldızladı: [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>2026-11-28</sub>
