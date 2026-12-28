@@ -68,9 +68,8 @@
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-- ⬆️ Pushed 2 commits to [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
+- ⬆️ Pushed 3 commits to [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
 - ⭐ Starred [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>2026-11-28</sub>
-- ⭐ Starred [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) <sub>2026-11-27</sub>
 <!-- ACTIVITY:END -->
 
 ---

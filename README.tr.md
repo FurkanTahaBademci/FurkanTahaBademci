@@ -68,9 +68,8 @@
 ## ⚡ Son Etkinlikler
 
 <!-- ACTIVITY:START -->
-- ⬆️ 2 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
+- ⬆️ 3 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
 - ⭐ Yıldızladı: [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>2026-11-28</sub>
-- ⭐ Yıldızladı: [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) <sub>2026-11-27</sub>
 <!-- ACTIVITY:END -->
 
 ---
