@@ -68,7 +68,7 @@
 ## ⚡ Son Etkinlikler
 
 <!-- ACTIVITY:START -->
-- ⬆️ 3 commit gönderdi: [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
+<sub>Her gün GitHub Actions tarafından otomatik üretilir — elle düzenlemeye gerek yok.</sub>
 <!-- ACTIVITY:END -->
 
 ---

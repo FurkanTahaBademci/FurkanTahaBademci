@@ -68,7 +68,7 @@
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-- ⬆️ Pushed 3 commits to [mindcore](https://github.com/FurkanTahaBademci/mindcore) <sub>2026-12-26</sub>
+<sub>Auto-generated daily by a GitHub Action — no manual edits needed.</sub>
 <!-- ACTIVITY:END -->
 
 ---
